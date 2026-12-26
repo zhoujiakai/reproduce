@@ -11,6 +11,5 @@
 用相机对 玻璃转子流量计与刻度尺 进行拍照，观察转子在刻度尺上的位置，转换为流量值。
 
 ### Panjapornpon, C.; Chinchalongporn, P.; Bardeeniz, S.; Makkayatorn, R.; Wongpunnawat, W. Reinforcement Learning Control with Deep Deterministic Policy Gradient Algorithm for Multivariable pH Process. Processes 2022, 10, 2514. https://doi.org/10.3390/pr10122514
-用 DDPG 分开训练两个独立的智能体，在酸碱中和仿真控制中，两个智能体分别控制入水流量和滴定液流量，一同维持液位高度和pH值稳定。
-Panjapornpon等基于物料守恒的原理，推导了环境对象的状态转换公式。
-该论文未公开仿真模型及代码。笔者的实验复现，基于Simulink搭建环境模型，使用Matlab实现DDPG算法并搭建智能体，并对网络结构和训练超参数进行调整，效果优于PI控制器。
+液位智能体和pH智能体共同控制入水流量和药物流量，以共同维持液位高度和pH值稳定。使用Matlab和Simulink，基于物料守恒的原理，仿真酸碱中和反应过程。用DDPG算法对两个智能体进行独立训练，双智能体的控制效果优于双PI控制器。
+
