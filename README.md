@@ -11,5 +11,5 @@
 用相机对 玻璃转子流量计与刻度尺 进行拍照，观察转子在刻度尺上的位置，转换为流量值。
 
 ### Panjapornpon, C.; Chinchalongporn, P.; Bardeeniz, S.; Makkayatorn, R.; Wongpunnawat, W. Reinforcement Learning Control with Deep Deterministic Policy Gradient Algorithm for Multivariable pH Process. Processes 2022, 10, 2514. https://doi.org/10.3390/pr10122514
-液位智能体和pH智能体共同控制入水流量和药物流量，以共同维持液位高度和pH值稳定。使用Matlab和Simulink，基于物料守恒计算液位高度pH值变化。用DDPG算法对两个智能体进行独立训练，双智能体的控制效果优于双PI控制器。
+液位智能体和pH智能体共同控制入水流量和药物流量，以共同维持液位高度和pH值稳定。使用Matlab和Simulink，基于物料守恒计算液位高度和pH值变化。用DDPG算法对两个智能体进行独立训练，双智能体的控制效果优于双PI控制器。
 
